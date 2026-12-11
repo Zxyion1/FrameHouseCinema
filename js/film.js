@@ -1,0 +1,3 @@
+// Shared selection rules: admin preview and public strip always agree.
+export function filmConfig(value){try{const c=JSON.parse(value||'{}');return {mode:c.mode==='manual'?'manual':'auto',ids:[...new Set(Array.isArray(c.ids)?c.ids.filter(x=>typeof x==='string'):[])]};}catch{return {mode:'auto',ids:[]};}}
+export function filmPhotos(photos,config){const published=photos.filter(p=>p.published);if(config.mode==='manual'){const byId=new Map(published.map(p=>[p.id,p]));return config.ids.map(id=>byId.get(id)).filter(Boolean);}const featured=published.filter(p=>p.featured);return (featured.length?featured:published).slice(0,12);}

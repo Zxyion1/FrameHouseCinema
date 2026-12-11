@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101216">
+  <meta name="description" content="FrameHouseCinema — photography and visual storytelling by Carter Gallagher, a Northwest Ohio photographer.">
+  <title>FrameHouseCinema | Carter Gallagher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="loader" id="loader"><span class="loader-mark">FH<span>.</span></span><span class="loader-line"></span><small>FRAMEHOUSECINEMA</small></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="FrameHouseCinema home"><span class="brand-mark">FH</span><span>FRAMEHOUSE<span class="brand-light">CINEMA</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-image" id="heroImage"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> NORTHWEST OHIO · PHOTOGRAPHY & FILM</p>
+        <h1>Film.<br><em>Photo.</em><br>Feeling.</h1>
+        <p class="hero-copy">Stories worth seeing.<br>Moments worth keeping.</p>
+        <a class="round-link" href="#work"><span>Explore the work</span><b>↓</b></a>
+      </div>
+      <div class="hero-index"><span>01</span><i></i><span>05</span></div>
+      <div class="hero-bottom"><span>INDEPENDENT PHOTOGRAPHER</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="ticker-section" aria-label="Photography film strip">
+      <div class="ticker-heading"><span>SELECTED MOMENTS</span><span>FRAMEHOUSECINEMA — CARTER GALLAGHER</span></div>
+      <div class="film-strip" id="filmStrip"><div class="film-track" id="filmTrack">
+        <div class="film-placeholder">YOUR PHOTOGRAPHY</div><div class="film-placeholder">YOUR PHOTOGRAPHY</div><div class="film-placeholder">YOUR PHOTOGRAPHY</div><div class="film-placeholder">YOUR PHOTOGRAPHY</div><div class="film-placeholder">YOUR PHOTOGRAPHY</div>
+      </div></div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 / THE PORTFOLIO</p><h2>Selected <em>work.</em></h2></div><p class="section-intro">A collection of moments, people, places, and stories captured through the lens.</p></div>
+      <div class="filter-row reveal" id="filters"><button class="filter active" data-category="all">All work <span>↗</span></button><button class="filter" data-category="sports">Sports</button><button class="filter" data-category="portraits">Portraits</button><button class="filter" data-category="nature">Nature</button><button class="filter" data-category="events">Events</button><button class="filter" data-category="architecture">Architecture</button><button class="filter" data-category="other">Other</button></div>
+      <div class="gallery-grid" id="galleryGrid"><div class="empty-state"><span>FH.</span><h3>Selected work coming soon.</h3><p>New photographs and stories are on the way.</p></div></div>
+      
+    </section>
+
+    <section class="statement-section">
+      <div class="statement-bg"></div><div class="statement-inner reveal"><p class="eyebrow">A FRAME CAN HOLD A FEELING</p><h2>Not just what<br>you <em>saw.</em><br>How it <em>felt.</em></h2><span class="statement-line"></span><p>Photography is the art of noticing — the split second, the small detail, the energy in a room, the story unfolding just outside the frame.</p></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><div><p class="eyebrow">02 / THE PHOTOGRAPHER</p><h2>Behind the <em>frame.</em></h2></div><p class="section-intro">A little about the person behind FrameHouseCinema.</p></div>
+      <div class="about-layout">
+        <div class="portrait-frame reveal" id="portraitFrame"><div class="portrait-placeholder"><span>YOUR PORTRAIT</span><small>ADD THROUGH ADMIN / ABOUT SETTINGS</small></div><span class="frame-corner"></span></div>
+        <div class="about-copy reveal"><p class="about-kicker">HELLO, I'M CARTER.</p><h3>Creating images<br>with <em>purpose.</em></h3>
+          <p>I'm Carter Gallagher, a Northwest Ohio photographer and Visual Communication Technology student at Bowling Green State University, graduating in 2027. My work focuses on capturing genuine moments, meaningful stories, and the details that make an image memorable.</p>
+          <p>Through my experience with BGSU Marketing and Brand Strategy and Troutner &amp; Schultz Photography, I've developed experience across sports, portraits, events, and a variety of photographic environments. My photographs have been featured on BGSU's website and social media platforms, as well as in school yearbooks throughout Northwest Ohio.</p>
+          <p>I'm passionate about the intersection of photography, technology, and visual storytelling. Whether I'm documenting the intensity of a sporting event, capturing the character of a person, or exploring the beauty of the natural world, my goal is to create images that do more than simply capture a moment — they tell a story worth remembering.</p>
+          <a href="#contact" class="text-link">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+      <div class="experience-grid reveal">
+        <article class="experience-card"><span class="card-number">01</span><p class="eyebrow">SEPTEMBER 2026 — PRESENT</p><h3>BGSU Marketing &amp;<br>Brand Strategy</h3><p>Student Photographer</p><small>University marketing, campus life, events, and photography featured across BGSU digital platforms.</small></article>
+        <article class="experience-card"><span class="card-number">02</span><p class="eyebrow">SEPTEMBER 2025 — MAY 2026</p><h3>Troutner &amp; Schultz<br>Photography</h3><p>Photographer</p><small>School and portrait photography, with work appearing in Hopewell-Loudon and New Riegel High School yearbooks.</small></article>
+        <article class="experience-card"><span class="card-number">03</span><p class="eyebrow">EDUCATION</p><h3>Bowling Green<br>State University</h3><p>Visual Communication Technology · Class of 2027</p><small>Photography, visual media, communication, and creative technology.</small></article>
+      </div>
+      <div class="gear-panel reveal"><div><p class="eyebrow">IN THE CAMERA BAG</p><h3>Tools of the <em>trade.</em></h3></div><div class="gear-list"><span>Canon EOS R6 Mark III <small>Owned camera body</small></span><span>Canon RF 70–200mm f/2.8 L <small>RF lens</small></span><span>Canon RF 24–70mm f/2.8 L <small>RF lens</small></span><span>Canon EF system <small>Additional system experience</small></span><span>Canon R5 / R5 C <small>Additional camera experience</small></span><span>Canon RF 400mm f/2.8 <small>Lens experience</small></span><span>Canon RF 15–35mm f/2.8 L <small>Lens experience</small></span></div></div>
+    </section>
+
+
+    <section class="contact-section" id="contact"><div class="contact-glow"></div><div class="contact-content reveal"><p class="eyebrow">03 / START A CONVERSATION</p><h2>Have a story<br>to <em>tell?</em></h2><p>For photography, creative projects, collaborations, or just to say hello.</p><a class="contact-email" href="mailto:FrameHouseCinema@gmail.com">FrameHouseCinema@gmail.com <span>↗</span></a></div><div class="contact-side">NORTHWEST OHIO<br>AVAILABLE FOR SELECT PROJECTS</div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">FH</span><span>FRAMEHOUSE<span class="brand-light">CINEMA</span></span></a><span>© <span id="year"></span> CARTER GALLAGHER · ALL RIGHTS RESERVED</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="image-viewer" id="imageViewer" aria-hidden="true"><button class="viewer-close" id="viewerClose" aria-label="Close image">×</button><button class="viewer-prev" id="viewerPrev" aria-label="Previous image">←</button><div class="viewer-image-wrap"><img id="viewerImage" alt=""><div class="viewer-caption"><p class="eyebrow" id="viewerCategory"></p><h2 id="viewerTitle">Photograph title</h2><p id="viewerDescription"></p></div></div><aside class="viewer-details"><p class="eyebrow">IMAGE DETAILS</p><h3 id="detailTitle">Photograph title</h3><dl><dt>CAMERA</dt><dd id="detailCamera">—</dd><dt>LENS</dt><dd id="detailLens">—</dd><dt>SETTINGS</dt><dd id="detailSettings">—</dd><dt>LOCATION</dt><dd id="detailLocation">—</dd></dl><p id="detailStory" class="detail-story"></p></aside><button class="viewer-next" id="viewerNext" aria-label="Next image">→</button></div>
+  <script>setTimeout(function(){document.getElementById("loader").classList.add("done");document.querySelectorAll(".reveal").forEach(function(el){if(!window.IntersectionObserver)el.classList.add("visible")})},2000)</script><script type="module" src="js/main.js"></script>
+</body>
+</html>
